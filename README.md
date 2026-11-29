@@ -43,5 +43,7 @@
 29. Print vowel character and count & along with display each character vowel & count
 30. Find employees earning less than at least one employee in HR - any
 31. Find employees earning less than every employee in HR - all
+32. Find the third-highest distinct salary in the company using sub query
+33. Find the third-highest salary with employee details using sub query
 
 ====================================================================
