@@ -45,5 +45,6 @@
 31. Find employees earning less than every employee in HR - all
 32. Find the third-highest distinct salary in the company using sub query
 33. Find the third-highest salary with employee details using sub query
+34. Find the Nth-highest distinct salary dynamically
 
 ====================================================================
