@@ -46,5 +46,9 @@
 32. Find the third-highest distinct salary in the company using sub query
 33. Find the third-highest salary with employee details using sub query
 34. Find the Nth-highest distinct salary dynamically
+35. Find the second-highest salary in each department
+36. Find the employee details of second-highest salary in each department
+
+
 
 ====================================================================
