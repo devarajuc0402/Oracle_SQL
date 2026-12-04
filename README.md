@@ -48,6 +48,7 @@
 34. Find the Nth-highest distinct salary dynamically
 35. Find the second-highest salary in each department
 36. Find the employee details of second-highest salary in each department
+37. Find departments having at least 3 employees
 
 
 
