@@ -53,7 +53,8 @@
 39. Find employees earning the lowest salary in each department
 40. Find the department with the second-highest number of employees
 41. Find employees who earn the highest salary in their department without using MAX() or DENSE_RANK()
-42. Find employees who earn more than every employee in department 13.
+42. Find employees who earn more than every employee in department 13
+43. Find the department whose average salary is the highest
 
 
 
