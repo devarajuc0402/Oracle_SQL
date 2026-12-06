@@ -51,6 +51,7 @@
 37. Find departments having at least 3 employees
 38. Find departments where average salary is greater than 60,000
 39. Find employees earning the lowest salary in each department
+40. Find the department with the second-highest number of employees
 
 
 
