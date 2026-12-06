@@ -14,3 +14,17 @@ where not exists (
     where e1.dept_id = e2.dept_id and
         e1.salary < e2.salary
 );
+
+
+select max(salary)
+from employee
+where dept_id = 13;
+
+
+select *
+from employee
+where salary > all (
+    select salary
+    from employee
+    where dept_id = 13
+);
